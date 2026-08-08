@@ -1,0 +1,14 @@
+{
+    "name": "Windows Cloud Studio",
+    "image": "dockur/windows",
+    "customizations": {
+        "codespaces": {
+            "openPorts": [8006]
+        }
+    },
+    "containerEnv": {
+        "VERSION": "win11",
+        "RAM_SIZE": "8G",
+        "CPU_CORES": "4"
+    }
+}
